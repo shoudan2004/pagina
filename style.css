@@ -1,0 +1,22 @@
+/* Fondo general */
+body {
+    background-color: #f0f0ff;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+h1 {
+    color: blue;
+    text-align: center;
+    font-size: 45px;
+    borde: 2px solid red;
+}p {
+    font-size: 18px;
+    color: #333333;
+    text-aling: justify;
+    background: #ffffe0;
+    padding: 10px;
+    border-radius: 5px;
+}
+footer {
+    color: green;
+}
